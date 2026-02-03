@@ -1,5 +1,3 @@
----
-
 # 📜 Log Monitoring & Forensic Analysis Report
 
 **Intern Name:** *Yuvaraj*
